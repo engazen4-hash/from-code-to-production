@@ -21,6 +21,12 @@ def calculate():
         result = a + b
     elif op == "subtract":
         result = a - b
+    elif op == "multiply":
+        result = a * b
+    elif op == "divide":
+        if b == 0:
+            return {"error": "cannot divide by zero"}, 400
+        result = a / b
     else:
         return {"error": "unknown operation"}, 400
 
